@@ -1,0 +1,11 @@
+ticker,name,archetype,fiscal_year_end,revenue_billions,cost_of_revenue_billions
+MSFT,Microsoft,Subscription & cloud SaaS,2026-06-30,331.839,106.374
+NFLX,Netflix,Subscription & cloud SaaS,2025-12-31,45.183,23.275
+CRM,Salesforce,Subscription & cloud SaaS,2026-01-31,41.525,9.27
+GOOGL,Alphabet,Digital advertising,2025-12-31,402.836,162.535
+META,Meta Platforms,Digital advertising,2025-12-31,200.966,36.175
+AAPL,Apple,Hardware & ecosystem,2026-09-30,478.834,245.232
+TSLA,Tesla,Hardware & ecosystem,2025-12-31,94.827,77.733
+V,Visa,Transaction tollbooth,2026-09-30,45.903,9.0
+MA,Mastercard,Transaction tollbooth,2025-12-31,32.791,7.251
+PYPL,PayPal,Transaction tollbooth,2025-12-31,33.172,17.707

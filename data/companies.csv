@@ -1,0 +1,26 @@
+ticker,name,sector,price,shares_outstanding,as_of
+AAPL,Apple,Technology,358.54,14532182000,2026-11-27
+MSFT,Microsoft,Technology,492.85,7426194552,2026-11-27
+NVDA,NVIDIA,Technology,150.49,24147000000,2026-11-27
+GOOGL,Alphabet,Communication Services,274.96,12294000000,2026-11-27
+AMZN,Amazon,Consumer Cyclical,254.12,10813138306,2026-11-27
+META,Meta Platforms,Communication Services,628.96,2556241253,2026-11-27
+TSLA,Tesla,Consumer Cyclical,400.0,3952757946,2026-11-27
+AVGO,Broadcom,Technology,312.34,4773629865,2026-11-27
+BRK-B,Berkshire Hathaway,Financial Services,580.79,2124519233,2026-11-27
+JPM,JPMorgan Chase,Financial Services,322.96,2655609509,2026-11-27
+V,Visa,Financial Services,429.56,1865800052,2026-11-27
+MA,Mastercard,Financial Services,666.96,871176114,2026-11-27
+WMT,Walmart,Consumer Defensive,133.13,7933746241,2026-11-27
+LLY,Eli Lilly,Healthcare,1392.38,890745031,2026-11-27
+XOM,Exxon Mobil,Energy,160.18,4079222444,2026-11-27
+COST,Costco,Consumer Defensive,1097.81,443129349,2026-11-27
+NFLX,Netflix,Communication Services,60.93,4106325903,2026-11-27
+KO,Coca-Cola,Consumer Defensive,97.4,4301902335,2026-11-27
+DIS,Disney,Communication Services,127.24,1708029668,2026-11-27
+NKE,Nike,Consumer Cyclical,37.32,1485308829,2026-11-27
+PYPL,PayPal,Financial Services,59.14,830658298,2026-11-27
+MCD,McDonald's,Consumer Cyclical,282.62,705784744,2026-11-27
+ORCL,Oracle,Technology,107.13,3117708046,2026-11-27
+CRM,Salesforce,Technology,198.21,823000000,2026-11-27
+SPOT,Spotify,Communication Services,620.38,205525454,2026-11-27
