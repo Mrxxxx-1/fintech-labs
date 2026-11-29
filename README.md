@@ -47,3 +47,9 @@ streamlit run apps/10-explorer/app.py         # Session 10
 | `data/business_models.csv` | Latest annual revenue and cost of revenue for 10 tech companies |
 
 Snapshots taken 2026-11-27 from Yahoo Finance, for education only. Not investment advice.
+
+## License
+
+Code in this repo is © 2026 Mingrui Xu under the [MIT License](LICENSE).
+
+The price snapshots in `data/` come from Yahoo Finance and are **not** covered by the MIT License; they are included for education only. The course lessons are a separate project under [CC BY-NC-SA 4.0](https://github.com/Mrxxxx-1/Fintech1).
