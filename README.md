@@ -2,23 +2,18 @@
 
 Hands-on labs for the **Mindset-First FinTech & Investing** course. No installation needed: everything runs in your browser.
 
-## Sessions 1–9 · Google Colab
+## Labs 1–4 · Google Colab
 
 Click a badge, then **File → Save a copy in Drive** so your work is saved to your own Google account.
 
 | # | Lab | Open |
 |---|-----|------|
-| 1 | What is Money & How Does FinTech Move It? | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/01-money-and-fintech.ipynb) |
-| 2 | Capital vs. Labor: The Power of Equity | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/02-capital-vs-labor.ipynb) |
-| 3 | Compounding: The 8th Wonder of the World | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/03-compounding.ipynb) |
-| 4 | Unicorns & Private Capital: SpaceX | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/04-spacex-private-capital.ipynb) |
-| 5 | Hardware Economics & IPO Mania: Unitree | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/05-unitree-ipo.ipynb) |
-| 6 | Digital Assets: Decentralized Money | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/06-digital-assets.ipynb) |
-| 7 | Risk vs. Reward: How to Survive Bear Markets | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/07-risk-and-drawdowns.ipynb) |
-| 8 | How Tech Giants Make Money | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/08-tech-business-models.ipynb) |
-| 9 | Market Psychology & AI-Powered Research | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/09-market-psychology-ai.ipynb) |
+| 1 | Build a Digital Ledger | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/lab1-digital-ledger.ipynb) |
+| 2 | Market vs. Mattress | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/lab2-market-vs-mattress.ipynb) |
+| 3 | Crypto vs. Stocks: Volatility | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/lab3-crypto-volatility.ipynb) |
+| 4 | Crashes and Recovery | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/lab4-crashes-and-recovery.ipynb) |
 
-## Sessions 10–16 · GitHub Codespaces
+## Lab 5 and projects · GitHub Codespaces
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Mrxxxx-1/fintech-labs?quickstart=1)
 
@@ -32,8 +27,8 @@ cd fintech-labs
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-jupyter lab                                   # Sessions 1–9
-streamlit run apps/10-explorer/app.py         # Session 10
+jupyter lab                                   # Labs 1–4
+streamlit run apps/10-explorer/app.py         # Lab 5
 ```
 
 ## When Yahoo Finance is blocked
